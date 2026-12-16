@@ -8,3 +8,4 @@ install it on the device
 #step 3
 open the file option then > preferences> find additional board manager option and add the link given below:
 https://espressif.github.io/arduino-esp32/package_esp32_index.json
+ check the following link if need any help to check what to type for additional baords in the arduino ide for any boards check:https://github.com/arduino/Arduino/wiki/Unofficial-list-of-3rd-party-boards-support-urls
