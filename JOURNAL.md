@@ -103,7 +103,16 @@ https://lapse.hackclub.com/timelapse/G9iIz9HDrF6w
 https://lapse.hackclub.com/timelapse/gbbbJz3NIBmH
 
 **Total time spent: 4h 26min**
+# DEC 16 : testing the protype of kicad with espc3 super mini module if it will last long with 3v cell or not how much current it ca supply etc
 
+Also documented the journal for the previous days. 
+today withouting changing anything in the pcb schemetics and design i am doing the wirrings etc with the espc3 mini with 3volts cell and i will upload code etc to check if it will work or not in arduino ide and check it everything works with supermini or not. in the first time also when i decided to use the esp32 c3 supermini module i used the 3volt cell to check for how much time it can make the red light on the board glow and I was fascinated that it lasted more than 24 hrs or so . I know it is not a paarameter to check if the power system is good or not .
+The wirrings etc is comleted . as you can see in this image .
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/29c5f72b-4665-482f-b517-d490e89bf450" />
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/6cef8700-567e-49f7-975e-02ff21d33347" />
 
+https://lapse.hackclub.com/timelapse/JqcyjRV8Zzxi
+https://lapse.hackclub.com/timelapse/G9iIz9HDrF6w
+https://lapse.hackclub.com/timelapse/spgVj6C2qiy0
 
-
+** Total time spent: **
