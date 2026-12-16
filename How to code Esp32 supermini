@@ -1,0 +1,10 @@
+Steps to code esp32 C3 super mini in arduino IDE
+# step 1
+Download the arduino ide from the website https://www.arduino.cc/en/software/ 
+
+# step 2
+install it on the device
+
+#step 3
+open the file option then > preferences> find additional board manager option and add the link given below:
+https://espressif.github.io/arduino-esp32/package_esp32_index.json
