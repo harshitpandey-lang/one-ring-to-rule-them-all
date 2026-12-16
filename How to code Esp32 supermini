@@ -9,3 +9,16 @@ install it on the device
 open the file option then > preferences> find additional board manager option and add the link given below:
 https://espressif.github.io/arduino-esp32/package_esp32_index.json
  check the following link if need any help to check what to type for additional baords in the arduino ide for any boards check:https://github.com/arduino/Arduino/wiki/Unofficial-list-of-3rd-party-boards-support-urls
+
+# step 3 
+click on the tools > boards > bords managerr
+search for the esp32 by espressif systems
+downlaod the one named as esp32 by espressif to learn more about it check :https://github.com/espressif/arduino-esp32
+
+# step 4
+downlaod the required library for the project you are mmaking 
+for my project no extra library is needed 
+
+# step 5 
+connect the esp32 c3 supermini throught the cable and check in the boards find the esp32 c3 supermini option slect it in bards manager.
+ 
